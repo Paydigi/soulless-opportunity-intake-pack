@@ -1,0 +1,153 @@
+[
+  {
+    "authority": "official",
+    "blocks": [],
+    "eligibility": "QUALIFIED",
+    "funding_signal": "headline",
+    "listing_id": "DEMO-1",
+    "observations": 1,
+    "offer_currency": "EUR",
+    "offer_reward_cents": 2500,
+    "organizer": "demo-org",
+    "payment_state": "UNVERIFIED_PAYMENT",
+    "rejected_payment_records": 1,
+    "settled_cents_by_currency": {},
+    "unknowns": []
+  },
+  {
+    "authority": "official",
+    "blocks": [
+      "nonwithdrawable_credit"
+    ],
+    "eligibility": "BLOCKED",
+    "funding_signal": "headline",
+    "listing_id": "DEMO-2",
+    "observations": 1,
+    "offer_currency": "EUR",
+    "offer_reward_cents": 2500,
+    "organizer": "demo-org",
+    "payment_state": "NO_PAYMENT",
+    "rejected_payment_records": 0,
+    "settled_cents_by_currency": {},
+    "unknowns": []
+  },
+  {
+    "authority": "official",
+    "blocks": [
+      "closed_or_expired"
+    ],
+    "eligibility": "BLOCKED",
+    "funding_signal": "headline",
+    "listing_id": "DEMO-3",
+    "observations": 2,
+    "offer_currency": "EUR",
+    "offer_reward_cents": 2500,
+    "organizer": "demo-org",
+    "payment_state": "NO_PAYMENT",
+    "rejected_payment_records": 0,
+    "settled_cents_by_currency": {},
+    "unknowns": []
+  },
+  {
+    "authority": "official",
+    "blocks": [
+      "assigned"
+    ],
+    "eligibility": "BLOCKED",
+    "funding_signal": "headline",
+    "listing_id": "DEMO-4",
+    "observations": 1,
+    "offer_currency": "EUR",
+    "offer_reward_cents": 2500,
+    "organizer": "demo-org",
+    "payment_state": "NO_PAYMENT",
+    "rejected_payment_records": 0,
+    "settled_cents_by_currency": {},
+    "unknowns": []
+  },
+  {
+    "authority": "official",
+    "blocks": [
+      "positive_entry_fee"
+    ],
+    "eligibility": "BLOCKED",
+    "funding_signal": "headline",
+    "listing_id": "DEMO-5",
+    "observations": 1,
+    "offer_currency": "EUR",
+    "offer_reward_cents": 2500,
+    "organizer": "demo-org",
+    "payment_state": "NO_PAYMENT",
+    "rejected_payment_records": 0,
+    "settled_cents_by_currency": {},
+    "unknowns": []
+  },
+  {
+    "authority": "official",
+    "blocks": [],
+    "eligibility": "CONDITIONAL",
+    "funding_signal": "headline",
+    "listing_id": "DEMO-6",
+    "observations": 1,
+    "offer_currency": "EUR",
+    "offer_reward_cents": 2500,
+    "organizer": "demo-org",
+    "payment_state": "NO_PAYMENT",
+    "rejected_payment_records": 0,
+    "settled_cents_by_currency": {},
+    "unknowns": [
+      "ai_allowed_unknown"
+    ]
+  },
+  {
+    "authority": "none_selected",
+    "blocks": [],
+    "eligibility": "CONDITIONAL",
+    "funding_signal": "unknown",
+    "listing_id": "DEMO-7",
+    "observations": 1,
+    "offer_currency": null,
+    "offer_reward_cents": null,
+    "organizer": "demo-org",
+    "payment_state": "NO_PAYMENT",
+    "rejected_payment_records": 0,
+    "settled_cents_by_currency": {},
+    "unknowns": [
+      "no_current_official_observation"
+    ]
+  },
+  {
+    "authority": "official",
+    "blocks": [],
+    "eligibility": "QUALIFIED",
+    "funding_signal": "escrow_observed",
+    "listing_id": "DEMO-8",
+    "observations": 1,
+    "offer_currency": "EUR",
+    "offer_reward_cents": 2500,
+    "organizer": "demo-org",
+    "payment_state": "SETTLED_EVIDENCE",
+    "rejected_payment_records": 0,
+    "settled_cents_by_currency": {
+      "EUR": 2500
+    },
+    "unknowns": []
+  },
+  {
+    "authority": "official",
+    "blocks": [
+      "closed_or_expired"
+    ],
+    "eligibility": "BLOCKED",
+    "funding_signal": "headline",
+    "listing_id": "DEMO-9",
+    "observations": 1,
+    "offer_currency": "EUR",
+    "offer_reward_cents": 2500,
+    "organizer": "demo-org",
+    "payment_state": "NO_PAYMENT",
+    "rejected_payment_records": 0,
+    "settled_cents_by_currency": {},
+    "unknowns": []
+  }
+]
